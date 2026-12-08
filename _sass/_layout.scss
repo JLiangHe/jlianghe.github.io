@@ -22,6 +22,7 @@
   line-height: 56px;
   letter-spacing: -1px;
   float: left;
+  text-decoration: none;
 
   img {
     height: 28px;
@@ -48,6 +49,7 @@
   .page-link {
     color: $text-color;
     line-height: $base-line-height;
+    text-decoration: none;
 
     // Gaps between nav items, but not on the first one
     &:not(:first-child) {

@@ -1,6 +1,6 @@
 .profile-pic {
   float: right;
-  width: 150px;
+  width: 190px;
   border: #ccc 1px solid;
   margin-left: 20px;
   border-radius: 5px;
@@ -75,4 +75,25 @@
     height: 160px;
     border: none;
   }
+}
+
+.link-icon {
+  width: 1em;
+  height: 1em;
+  margin-right: 5px;
+  vertical-align: -0.15em;
+  fill: currentColor;
+}
+
+.paper-link {
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+}
+
+.paper-link + .paper-link {
+  margin-left: 6px;
 }

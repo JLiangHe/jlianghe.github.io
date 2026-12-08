@@ -110,13 +110,13 @@ h4 {
 }
 h5 {
   font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 600;
   color: #00356b;  // Yale Blue
   margin-top: 30px;
   margin-bottom: 20px;
   padding-bottom: 8px;
-  border-bottom: 2px solid #e5e5e5;
+  border-bottom: 1px solid rgba(#00356b, 0.35);  // Yale Blue, semi-transparent
 }
 
 /**
@@ -124,7 +124,11 @@ h5 {
  */
 a {
   color: #00356b;  // Yale Blue
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(#00356b, 0.3);
+  transition: text-decoration-color 0.15s ease;
   //
   // &:visited {
   //   color: darken($brand-color, 15%);
@@ -132,7 +136,7 @@ a {
 
   &:hover {
     color: darken(#00356b, 10%);
-    text-decoration: underline;
+    text-decoration-color: currentColor;
   }
 }
 
@@ -160,7 +164,7 @@ b {
   }
 
   h5 {
-    font-size: 19px;  // Smaller than regular h5 (21px)
+    font-size: 20px;  // Smaller than regular h5 (22px)
     margin-bottom: 10px;  // Closer to content below (was 20px)
     padding-bottom: 5px;  // Smaller padding (was 8px)
   }
@@ -212,8 +216,8 @@ pre {
  * Wrapper
  */
 .wrapper {
-  max-width: -webkit-calc(900px - (#{$spacing-unit} * 2));
-  max-width:         calc(900px - (#{$spacing-unit} * 2));
+  max-width: -webkit-calc(#{$content-width} - (#{$spacing-unit} * 2));
+  max-width:         calc(#{$content-width} - (#{$spacing-unit} * 2));
   margin-right: auto;
   margin-left: auto;
   padding-right: $spacing-unit;
@@ -221,8 +225,8 @@ pre {
   @extend %clearfix;
 
   @include media-query($on-laptop) {
-    max-width: -webkit-calc(900px - (#{$spacing-unit}));
-    max-width:         calc(900px - (#{$spacing-unit}));
+    max-width: -webkit-calc(#{$content-width} - (#{$spacing-unit}));
+    max-width:         calc(#{$content-width} - (#{$spacing-unit}));
     padding-right: $spacing-unit / 2;
     padding-left: $spacing-unit / 2;
   }
