@@ -97,3 +97,73 @@
 .paper-link + .paper-link {
   margin-left: 6px;
 }
+
+/**
+ * Selected Work cards: small animated illustration beside each paper
+ */
+.work-card {
+  display: flex;
+  align-items: stretch;
+  margin-bottom: 16px;
+  border: 1px solid #e5e4df;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+
+  @include media-query(700px) {
+    flex-direction: column;
+  }
+}
+
+.work-viz {
+  position: relative;
+  flex: 0 0 29%;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 8px 12px;  // keep the drawings clear of the panel border
+  background: #fafaf8;
+  border-right: 1px solid #e5e4df;
+
+  @include media-query(700px) {
+    flex-basis: auto;
+    border-right: 0;
+    border-bottom: 1px solid #e5e4df;
+  }
+
+  canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 385 / 264;
+  }
+
+  // The recipe plot is taller, to fill its panel.
+  #viz-recipe {
+    aspect-ratio: 385 / 292;
+  }
+}
+
+.work-text {
+  flex: 1;
+  align-self: center;
+  padding: 14px 18px;
+  line-height: 1.6;
+}
+
+.paper-tldr {
+  margin-top: 6px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #4a5d75;  // Yale blue mixed with grey
+
+  b {
+    color: #00356b;
+  }
+}
+
+.section-note {
+  margin: -2px 0 10px;
+  font-size: 14px;
+  color: $grey-color;
+}

@@ -39,6 +39,11 @@ Shenghao Qin\*, <u>Jianliang He</u>\*, Qi Kuang\*, Bowen Gang, and Yin Xia.<br>
 
 <ul class="llm-papers">
   <li>
+    <b>An Open-Source Recipe for LLM Data Synthesis and Post-Training in Scientific Reasoning and Agentic Coding.</b><br>
+    <div class="paper-byline"><u>Jianliang He</u>, Siyu Chen, Leda Wang, Fengzhuo Zhang, Amin Karbasi, and Zhuoran Yang.</div>
+    <i>Technical Report</i>, 2026. <a class="paper-link" href="assets/files/sci_llm_recipe.pdf">[pdf]</a>
+  </li>
+  <li>
     <b>Relative Generalization Invariance of LLM Pretraining.</b><br>
     <div class="paper-byline">Fengzhuo Zhang, Shuche Wang, Shenggui Li, Tianyu Ruan, <u>Jianliang He</u>, Ivor Tsang, Tianyu Pang, Chao Du, Tianwei Zhang, and Zhuoran Yang.</div>
     Submitted, arXiv:2609.33016, 2026. <a class="paper-link" href="https://arxiv.org/abs/2609.33016">[arXiv]</a><a class="paper-link" href="https://arxiv.org/pdf/2609.33016">[pdf]</a>

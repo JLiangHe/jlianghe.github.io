@@ -10,7 +10,7 @@ profile_picture:
 Hi! I'm a third-year Ph.D. student at <a href="https://statistics.yale.edu/">Department of Statistics and Data Science, Yale University</a>, 
 	advised by <a href="https://zhuoranyang.github.io/">Prof. Zhuoran Yang</a>.
 	I was also affiliated with <a href="https://cadmy.yale.edu/">Center for Algorithms, Data, and Market Design at Yale (CADMY)</a>.
-Prior to that, I obtained my Bachelor of Science in Statistics from <a href="https://www.fdsm.fudan.edu.cn/aboutus/default.html">School of Management</a> at <a href="https://www.fudan.edu.cn/">Fudan University</a>. 
+Prior to that, I obtained my Bachelor of Science in Statistics from <a href="https://www.fdsm.fudan.edu.cn/">School of Management</a> at <a href="https://www.fudan.edu.cn/">Fudan University</a>. 
 </p>
 
 <p>
@@ -40,14 +40,40 @@ My research interests lie in statistics, optimization, machine learning and thei
 
 <div class="compact-section">
 <h5> Selected Work</h5>
-<ul>
-<li><b>Neural Networks Provably Learn Spectral Representations for Group Composition.</b><br>
+<p class="section-note">* denotes equal contribution.</p>
+<div class="work-card">
+<div class="work-viz">
+<canvas id="viz-group" role="img" aria-label="Illustration: the group S4 drawn as its Cayley graph feeds a two-layer neural network. An arrow from the group to the representation space marks that the features are the group's own irreducible representations. During training each hidden neuron takes the colour of a single irreducible representation. For three neurons, the learned representation's coefficient blocks in the first and second layers become low-rank and aligned."></canvas>
+</div>
+<div class="work-text">
+<b>Neural Networks Provably Learn Spectral Representations for Group Composition.</b><br>
 <u>Jianliang He</u>*, Leda Wang*, Fengzhuo Zhang, Siyu Chen, and Zhuoran Yang.<br>
-Submitted, arXiv.2606.02993, 2026. <a class="paper-link" href="https://arxiv.org/abs/2606.02993">[arXiv]</a><a class="paper-link" href="https://arxiv.org/pdf/2606.02993">[pdf]</a><a class="paper-link" href="https://github.com/Y-Agent/nn-group-representation-learning">[code]</a><a class="paper-link" href="assets/files/group_slides.pdf">[slides]</a></li>
-<li><b>On the Mechanism and Dynamics of Modular Addition: Fourier Features, Lottery Ticket, and Grokking.</b><br>
+Submitted, arXiv.2606.02993, 2026. <a class="paper-link" href="https://arxiv.org/abs/2606.02993">[arXiv]</a><a class="paper-link" href="https://arxiv.org/pdf/2606.02993">[pdf]</a><a class="paper-link" href="https://github.com/Y-Agent/nn-group-representation-learning">[code]</a><a class="paper-link" href="assets/files/group_slides.pdf">[slides]</a>
+<div class="paper-tldr"><b>TL;DR:</b> Trained on group composition, each neuron of a two-layer network provably learns a single irreducible representation, with weights that are low-rank and aligned across layers in the representation space. We further characterize the network output in the mean-field limit.</div>
+</div>
+</div>
+<div class="work-card">
+<div class="work-viz">
+<canvas id="viz-modadd" role="img" aria-label="Illustration for the task (a+b) mod p: a two-layer neural network whose hidden neurons turn blue during training. For three neurons, three tiles show the weights changing from noise into a clean cosine wave, the Fourier magnitudes changing from equal bars to a single bar, and two phase lines moving together until they meet."></canvas>
+</div>
+<div class="work-text">
+<b>On the Mechanism and Dynamics of Modular Addition: Fourier Features, Lottery Ticket, and Grokking.</b><br>
 <u>Jianliang He</u>, Leda Wang, Siyu Chen, and Zhuoran Yang.<br>
-Submitted, arXiv.2602.16849, 2026. <a class="paper-link" href="https://arxiv.org/abs/2602.16849">[arXiv]</a><a class="paper-link" href="https://arxiv.org/pdf/2602.16849">[pdf]</a><a class="paper-link" href="https://github.com/Y-Agent/modular-addition-feature-learning">[code]</a><a class="paper-link" href="https://y-agent.github.io/posts/modular_addition_feature_learning/">[blog]</a></li>
-</ul>
+Submitted, arXiv.2602.16849, 2026. <a class="paper-link" href="https://arxiv.org/abs/2602.16849">[arXiv]</a><a class="paper-link" href="https://arxiv.org/pdf/2602.16849">[pdf]</a><a class="paper-link" href="https://github.com/Y-Agent/modular-addition-feature-learning">[code]</a><a class="paper-link" href="https://y-agent.github.io/posts/modular_addition_feature_learning/">[blog]</a>
+<div class="paper-tldr"><b>TL;DR:</b> Two-layer networks solve modular addition with single-frequency Fourier features, predicting correctly by a symmetric majority vote. A lottery-ticket competition at initialization picks each neuron's frequency, and grokking is induced by perturbed feature learning.</div>
+</div>
+</div>
+<div class="work-card">
+<div class="work-viz">
+<canvas id="viz-recipe" role="img" aria-label="Illustration: a stack of pages of source text is turned into three kinds of data: verifiable questions, rubric-graded problems, and agentic coding tasks. The data passes through a distill step for the supervised stages and a filter step for the reinforcement learning stages, and is allocated to four training stages, Mixed SFT, Agentic SFT, Reasoning RL and Agentic RL, which fill in one after another as training passes through them."></canvas>
+</div>
+<div class="work-text">
+<b>An Open-Source Recipe for LLM Data Synthesis and Post-Training in Scientific Reasoning and Agentic Coding.</b><br>
+<u>Jianliang He</u>, Siyu Chen, Leda Wang, Fengzhuo Zhang, Amin Karbasi, and Zhuoran Yang.<br>
+<i>Technical Report</i>, 2026. <a class="paper-link" href="assets/files/sci_llm_recipe.pdf">[pdf]</a>
+<div class="paper-tldr"><b>TL;DR:</b> An open recipe for frontier science that co-designs data synthesis and the post-training pipeline for both scientific reasoning and agentic coding, starting from unstructured golden source text. The resulting 9B model outperforms open 30B-scale models on the target benchmarks.</div>
+</div>
+</div>
 </div>
 
 <div class="compact-section">
@@ -57,3 +83,5 @@ Submitted, arXiv.2602.16849, 2026. <a class="paper-link" href="https://arxiv.org
 <li><b>Teaching Assistant:</b> S&DS 2410 Probability Theory, S&DS 265 Introductory Machine Learning, MANA130083.01 Nonparametric Statistics.</li>
 </ul>
 </div>
+
+<script src="{{ "/assets/js/viz.js" | absolute_url }}" defer></script>
