@@ -84,4 +84,4 @@ Submitted, arXiv.2602.16849, 2026. <a class="paper-link" href="https://arxiv.org
 </ul>
 </div>
 
-<script src="{{ "/assets/js/viz.js" | absolute_url }}" defer></script>
+<script src="{{ "/assets/js/viz.js" | absolute_url }}?v={{ site.time | date: "%s" }}" defer></script>
